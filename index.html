@@ -35,7 +35,10 @@ body {
     overflow-x:hidden;
 }
 
-a { text-decoration:none;color:inherit; }
+a {
+    text-decoration:none;
+    color:inherit;
+}
 
 .container {
     width:min(1120px,90%);
@@ -447,7 +450,7 @@ section { padding:100px 0; }
     max-width:600px;
 }
 
-/* DORMITORY - CSS ILLUSTRATION */
+/* DORMITORY ILLUSTRATION */
 
 .dorm { background:#e9e2d5; }
 
@@ -488,9 +491,7 @@ section { padding:100px 0; }
     border-bottom:220px solid #788b70;
 }
 
-.mountain.one {
-    left:-80px;
-}
+.mountain.one { left:-80px; }
 
 .mountain.two {
     right:-110px;
@@ -566,7 +567,7 @@ section { padding:100px 0; }
     color:var(--green);
 }
 
-/* GROWTH */
+/* PERSONAL GROWTH */
 
 .growth {
     background:var(--green);
@@ -620,6 +621,35 @@ section { padding:100px 0; }
     color:#cbd4ca;
     font-size:12px;
     line-height:1.8;
+}
+
+/* AWARD PHOTO ONLY */
+
+.award-section {
+    background:var(--paper);
+    padding:75px 0;
+}
+
+.award-photo {
+    max-width:520px;
+    margin:auto;
+    padding:12px;
+    background:white;
+    border:1px solid var(--line);
+    box-shadow:0 15px 40px rgba(36,61,50,.08);
+    transform:rotate(-1deg);
+    transition:.4s;
+}
+
+.award-photo:hover {
+    transform:rotate(0deg) translateY(-5px);
+}
+
+.award-photo img {
+    display:block;
+    width:100%;
+    height:auto;
+    object-fit:contain;
 }
 
 /* FOOTER */
@@ -750,15 +780,21 @@ footer {
         border-left-width:130px;
         border-right-width:130px;
     }
+
+    .award-photo {
+        max-width:100%;
+    }
 }
 </style>
 </head>
 
 <body>
 
+<!-- NAVIGATION -->
 <nav>
     <div class="container nav-inner">
         <a href="#" class="logo">UME<span>.</span></a>
+
         <div class="nav-links">
             <a href="#about">About</a>
             <a href="#journey">Journey</a>
@@ -768,10 +804,13 @@ footer {
     </div>
 </nav>
 
+<!-- HERO -->
 <header class="hero">
     <div class="container hero-grid">
+
         <div class="hero-text reveal">
             <div class="eyebrow">A little story about me · 2026</div>
+
             <h1>MAGAL<br><span>UME.</span></h1>
 
             <p class="hero-description">
@@ -790,11 +829,13 @@ footer {
             <img src="profile.jpg" alt="Ume Profile Photo">
             <div class="image-note">Nice to meet you!</div>
         </div>
+
     </div>
 
     <div class="hero-number">01</div>
 </header>
 
+<!-- MARQUEE -->
 <div class="marquee">
     <div class="marquee-content">
         MY STORY <span>✳</span> MY JOURNEY <span>✳</span>
@@ -803,8 +844,10 @@ footer {
     </div>
 </div>
 
+<!-- ABOUT -->
 <section class="about" id="about">
     <div class="container about-grid">
+
         <div class="about-side reveal">
             <div class="section-label">01 / Get to know me</div>
             <h2 class="section-title">More than just a name.</h2>
@@ -836,14 +879,18 @@ footer {
                 has become part of my story."
             </div>
         </div>
+
     </div>
 </section>
 
+<!-- ORIGIN -->
 <section class="origin">
     <div class="container origin-grid">
+
         <div class="reveal">
             <div class="section-label">02 / Where it started</div>
             <h2 class="section-title">A childhood in Tembagapura.</h2>
+
             <p class="section-text">
                 I spent my childhood in Tembagapura, a small town in
                 Central Papua. It is where I began my education,
@@ -855,27 +902,34 @@ footer {
         <div class="origin-card reveal">
             <div class="location">My hometown</div>
             <h3>Tembagapura,<br>Central Papua.</h3>
+
             <p>
                 The place where my story began, where I grew up,
                 learned new things, and built friendships that
                 became meaningful to me.
             </p>
+
             <div class="origin-line"></div>
         </div>
+
     </div>
 </section>
 
+<!-- FAMILY -->
 <section class="family">
     <div class="container">
+
         <div class="family-heading reveal">
             <div class="section-label">03 / My family</div>
             <h2 class="section-title">A home full of love and support.</h2>
         </div>
 
         <div class="family-grid">
+
             <div class="family-main reveal">
                 <div class="family-number">06</div>
                 <h3>Six siblings.<br>One family.</h3>
+
                 <p>
                     I grew up with three sisters and three brothers
                     in a family that always encourages me to do
@@ -885,6 +939,7 @@ footer {
 
             <div class="family-detail reveal">
                 <h3>My biggest support system.</h3>
+
                 <p>
                     My family has always been there to support me.
                     Their love and encouragement remind me that
@@ -892,12 +947,15 @@ footer {
                     growing, and discovering new things in life.
                 </p>
             </div>
+
         </div>
     </div>
 </section>
 
+<!-- SCHOOL JOURNEY -->
 <section class="school" id="journey">
     <div class="container">
+
         <div class="school-header reveal">
             <div>
                 <div class="section-label">04 / My education</div>
@@ -911,9 +969,11 @@ footer {
         </div>
 
         <div class="timeline">
+
             <div class="timeline-item reveal">
                 <div class="timeline-date">Chapter 01</div>
                 <h3>Elementary School</h3>
+
                 <p>
                     My educational journey began in Tembagapura.
                     It was where I started learning, making friends,
@@ -924,6 +984,7 @@ footer {
             <div class="timeline-item reveal">
                 <div class="timeline-date">Chapter 02</div>
                 <h3>Middle School</h3>
+
                 <p>
                     I continued my education in the same town.
                     During these years, I grew up with friends
@@ -934,6 +995,7 @@ footer {
             <div class="timeline-item reveal">
                 <div class="timeline-date">Chapter 03</div>
                 <h3>Manado Independent School</h3>
+
                 <p>
                     When I entered MIS, I faced a new environment
                     and a different learning experience.
@@ -946,6 +1008,7 @@ footer {
             <div class="timeline-item reveal">
                 <div class="timeline-date">Chapter 04</div>
                 <h3>Grade 11</h3>
+
                 <p>
                     With guidance and support from my teachers,
                     I gradually improved my English skills.
@@ -953,14 +1016,15 @@ footer {
                     and growing through every experience.
                 </p>
             </div>
+
         </div>
     </div>
 </section>
 
+<!-- DORMITORY -->
 <section class="dorm" id="dorm">
     <div class="container dorm-grid">
 
-        <!-- CSS ILLUSTRATION: NO EXTRA IMAGE FILE -->
         <div class="dorm-art reveal">
             <div class="sun"></div>
             <div class="mountain one"></div>
@@ -978,6 +1042,7 @@ footer {
 
         <div class="dorm-content reveal">
             <div class="section-label">05 / Life in the dormitory</div>
+
             <h2 class="section-title">Friends who became family.</h2>
 
             <p class="section-text">
@@ -1000,11 +1065,14 @@ footer {
                 friendships we build along the way."
             </div>
         </div>
+
     </div>
 </section>
 
+<!-- PERSONAL GROWTH -->
 <section class="growth" id="growth">
     <div class="container">
+
         <div class="section-label reveal">06 / Personal growth</div>
 
         <h2 class="section-title reveal">
@@ -1022,6 +1090,7 @@ footer {
         </p>
 
         <div class="growth-cards">
+
             <div class="growth-card reveal">
                 <span>01 / ADAPT</span>
                 <h3>Adjusting</h3>
@@ -1048,17 +1117,32 @@ footer {
                     challenges, and experiences.
                 </p>
             </div>
+
         </div>
     </div>
 </section>
 
+<!-- AWARD: PHOTO ONLY -->
+<section class="award-section">
+    <div class="container">
+        <div class="award-photo reveal">
+            <img src="award.jpg" alt="Award Photo">
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
 <footer>
     <div class="container">
+
         <div class="footer-content reveal">
             <div class="section-label">Thank you for visiting</div>
-            <h2>This is my story.<br>
+
+            <h2>
+                This is my story.<br>
                 <span>And it continues.</span>
             </h2>
+
             <p>Magal Umeneme · Ume · Grade 11</p>
         </div>
 
@@ -1067,6 +1151,7 @@ footer {
             <span>MADE WITH PERSONALITY & PURPOSE</span>
             <span>TEMBAGAPURA — MANADO</span>
         </div>
+
     </div>
 </footer>
 
