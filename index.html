@@ -1,0 +1,1090 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ume | Personal Journey</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+:root {
+    --cream:#f5f0e7;
+    --paper:#fffdf8;
+    --green:#243d32;
+    --green-light:#526c58;
+    --orange:#c87550;
+    --text:#28342c;
+    --muted:#777b70;
+    --line:#ded8ca;
+}
+
+* {
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html { scroll-behavior:smooth; }
+
+body {
+    background:var(--cream);
+    color:var(--text);
+    font-family:'DM Sans',sans-serif;
+    overflow-x:hidden;
+}
+
+a { text-decoration:none;color:inherit; }
+
+.container {
+    width:min(1120px,90%);
+    margin:auto;
+}
+
+nav {
+    padding:23px 0;
+    border-bottom:1px solid var(--line);
+}
+
+.nav-inner {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.logo {
+    font-family:'Playfair Display',serif;
+    font-size:25px;
+    font-weight:800;
+    color:var(--green);
+}
+
+.logo span { color:var(--orange); }
+
+.nav-links {
+    display:flex;
+    gap:30px;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:1px;
+    text-transform:uppercase;
+}
+
+.nav-links a:hover { color:var(--orange); }
+
+/* HERO */
+
+.hero {
+    padding:85px 0 100px;
+    position:relative;
+}
+
+.hero-grid {
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:65px;
+    align-items:center;
+}
+
+.eyebrow,.section-label {
+    color:var(--orange);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:3px;
+    text-transform:uppercase;
+    margin-bottom:20px;
+}
+
+.hero h1 {
+    font-family:'Playfair Display',serif;
+    color:var(--green);
+    font-size:clamp(65px,9vw,115px);
+    line-height:.95;
+    letter-spacing:-5px;
+}
+
+.hero h1 span {
+    color:var(--orange);
+    font-style:italic;
+}
+
+.hero-description {
+    max-width:440px;
+    margin-top:28px;
+    color:var(--muted);
+    font-size:15px;
+    line-height:1.9;
+}
+
+.hero-buttons {
+    display:flex;
+    align-items:center;
+    gap:25px;
+    margin-top:35px;
+}
+
+.primary-btn {
+    background:var(--green);
+    color:white;
+    padding:15px 25px;
+    border-radius:3px;
+    font-size:12px;
+    font-weight:700;
+    letter-spacing:1px;
+    transition:.3s;
+}
+
+.primary-btn:hover {
+    background:var(--orange);
+    transform:translateY(-3px);
+}
+
+.text-btn {
+    font-size:12px;
+    font-weight:700;
+    border-bottom:1px solid var(--orange);
+    padding-bottom:5px;
+}
+
+.hero-image {
+    position:relative;
+    padding:15px;
+    border:1px solid var(--line);
+    transform:rotate(2deg);
+}
+
+.hero-image img {
+    width:100%;
+    height:470px;
+    object-fit:cover;
+    display:block;
+    background:#d9d3c5;
+}
+
+.image-note {
+    position:absolute;
+    bottom:-25px;
+    left:-30px;
+    background:var(--orange);
+    color:white;
+    padding:18px 25px;
+    font-family:'Playfair Display',serif;
+    font-size:19px;
+    transform:rotate(-5deg);
+}
+
+.hero-number {
+    position:absolute;
+    right:0;
+    top:30px;
+    font-family:'Playfair Display',serif;
+    font-size:130px;
+    color:rgba(36,61,50,.05);
+    pointer-events:none;
+}
+
+/* MARQUEE */
+
+.marquee {
+    background:var(--green);
+    color:var(--cream);
+    padding:19px 0;
+    overflow:hidden;
+    white-space:nowrap;
+}
+
+.marquee-content {
+    display:inline-block;
+    animation:move 25s linear infinite;
+    font-family:'Playfair Display',serif;
+    font-size:22px;
+    letter-spacing:3px;
+}
+
+.marquee-content span {
+    color:#e5a27f;
+    margin:0 25px;
+}
+
+@keyframes move {
+    from { transform:translateX(0); }
+    to { transform:translateX(-50%); }
+}
+
+/* GENERAL */
+
+section { padding:100px 0; }
+
+.section-title {
+    font-family:'Playfair Display',serif;
+    color:var(--green);
+    font-size:clamp(38px,5vw,58px);
+    line-height:1.15;
+}
+
+.section-text {
+    color:var(--muted);
+    font-size:14px;
+    line-height:2;
+}
+
+/* ABOUT */
+
+.about { background:var(--paper); }
+
+.about-grid {
+    display:grid;
+    grid-template-columns:.8fr 1.2fr;
+    gap:85px;
+    align-items:start;
+}
+
+.about-side {
+    position:sticky;
+    top:40px;
+}
+
+.about-side .big-number {
+    font-family:'Playfair Display',serif;
+    font-size:150px;
+    color:var(--orange);
+    line-height:1;
+    margin-top:25px;
+}
+
+.about-content p { margin-bottom:22px; }
+
+.about-quote {
+    margin-top:35px;
+    padding:25px 30px;
+    border-left:4px solid var(--orange);
+    background:var(--cream);
+    font-family:'Playfair Display',serif;
+    font-size:23px;
+    color:var(--green);
+    line-height:1.5;
+}
+
+/* ORIGIN */
+
+.origin {
+    background:var(--green);
+    color:var(--cream);
+}
+
+.origin-grid {
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:70px;
+    align-items:center;
+}
+
+.origin .section-title { color:var(--cream); }
+
+.origin .section-text {
+    color:#d0d7cc;
+    margin-top:25px;
+}
+
+.origin-card {
+    background:#304c3e;
+    padding:45px;
+    border:1px solid rgba(255,255,255,.15);
+}
+
+.origin-card .location {
+    font-size:11px;
+    color:#e5a27f;
+    font-weight:800;
+    letter-spacing:3px;
+    text-transform:uppercase;
+}
+
+.origin-card h3 {
+    font-family:'Playfair Display',serif;
+    font-size:42px;
+    margin:20px 0;
+}
+
+.origin-card p {
+    color:#d0d7cc;
+    font-size:13px;
+    line-height:1.9;
+}
+
+.origin-line {
+    width:60px;
+    height:3px;
+    background:var(--orange);
+    margin-top:30px;
+}
+
+/* FAMILY */
+
+.family { background:var(--cream); }
+
+.family-heading {
+    max-width:650px;
+    margin-bottom:55px;
+}
+
+.family-grid {
+    display:grid;
+    grid-template-columns:1.1fr .9fr;
+    gap:30px;
+}
+
+.family-main {
+    background:var(--orange);
+    color:white;
+    padding:45px;
+    min-height:330px;
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.family-main h3 {
+    font-family:'Playfair Display',serif;
+    font-size:45px;
+    line-height:1.15;
+}
+
+.family-main p {
+    font-size:13px;
+    line-height:1.9;
+    max-width:400px;
+}
+
+.family-number {
+    font-family:'Playfair Display',serif;
+    font-size:90px;
+    line-height:1;
+    color:rgba(255,255,255,.35);
+}
+
+.family-detail {
+    background:var(--paper);
+    padding:40px;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.family-detail h3 {
+    font-family:'Playfair Display',serif;
+    font-size:30px;
+    color:var(--green);
+    margin-bottom:20px;
+}
+
+.family-detail p {
+    color:var(--muted);
+    font-size:13px;
+    line-height:2;
+}
+
+/* SCHOOL */
+
+.school { background:var(--paper); }
+
+.school-header {
+    display:flex;
+    justify-content:space-between;
+    align-items:end;
+    gap:30px;
+    margin-bottom:55px;
+}
+
+.school-header .section-text { max-width:350px; }
+
+.timeline {
+    position:relative;
+    max-width:800px;
+    margin-left:15px;
+    border-left:1px solid var(--line);
+}
+
+.timeline-item {
+    padding:0 0 45px 45px;
+    position:relative;
+}
+
+.timeline-item:last-child { padding-bottom:0; }
+
+.timeline-item::before {
+    content:'';
+    width:12px;
+    height:12px;
+    background:var(--orange);
+    border:4px solid var(--paper);
+    border-radius:50%;
+    position:absolute;
+    left:-7px;
+    top:4px;
+}
+
+.timeline-date {
+    color:var(--orange);
+    font-size:11px;
+    font-weight:800;
+    letter-spacing:2px;
+    text-transform:uppercase;
+}
+
+.timeline-item h3 {
+    font-family:'Playfair Display',serif;
+    font-size:27px;
+    color:var(--green);
+    margin:10px 0;
+}
+
+.timeline-item p {
+    color:var(--muted);
+    font-size:13px;
+    line-height:1.9;
+    max-width:600px;
+}
+
+/* DORMITORY - CSS ILLUSTRATION */
+
+.dorm { background:#e9e2d5; }
+
+.dorm-grid {
+    display:grid;
+    grid-template-columns:.9fr 1.1fr;
+    gap:65px;
+    align-items:center;
+}
+
+.dorm-art {
+    min-height:420px;
+    background:#d5c5a9;
+    position:relative;
+    overflow:hidden;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.sun {
+    position:absolute;
+    width:115px;
+    height:115px;
+    border-radius:50%;
+    background:#e9a878;
+    top:45px;
+    right:50px;
+}
+
+.mountain {
+    position:absolute;
+    bottom:0;
+    width:0;
+    height:0;
+    border-left:180px solid transparent;
+    border-right:180px solid transparent;
+    border-bottom:220px solid #788b70;
+}
+
+.mountain.one {
+    left:-80px;
+}
+
+.mountain.two {
+    right:-110px;
+    border-left-width:210px;
+    border-right-width:210px;
+    border-bottom:165px solid #526c58;
+}
+
+.house {
+    position:absolute;
+    bottom:0;
+    left:50%;
+    transform:translateX(-50%);
+    width:180px;
+    height:145px;
+    background:#f3e6d1;
+    z-index:2;
+}
+
+.house-roof {
+    position:absolute;
+    top:-85px;
+    left:-20px;
+    width:0;
+    height:0;
+    border-left:110px solid transparent;
+    border-right:110px solid transparent;
+    border-bottom:90px solid #b96f4e;
+}
+
+.house-door {
+    position:absolute;
+    bottom:0;
+    left:70px;
+    width:40px;
+    height:75px;
+    background:#526c58;
+}
+
+.house-window {
+    position:absolute;
+    top:25px;
+    width:35px;
+    height:35px;
+    background:#d99a70;
+    border:5px solid white;
+}
+
+.house-window.left { left:15px; }
+.house-window.right { right:15px; }
+
+.dorm-caption {
+    position:absolute;
+    z-index:4;
+    bottom:20px;
+    left:20px;
+    background:var(--green);
+    color:white;
+    padding:13px 17px;
+    font-size:10px;
+    letter-spacing:2px;
+    font-weight:700;
+}
+
+.dorm-content .section-text { margin-top:25px; }
+
+.dorm-note {
+    margin-top:30px;
+    padding-top:25px;
+    border-top:1px solid #cfc5b5;
+    font-family:'Playfair Display',serif;
+    font-size:21px;
+    color:var(--green);
+}
+
+/* GROWTH */
+
+.growth {
+    background:var(--green);
+    text-align:center;
+}
+
+.growth .section-label { color:#e5a27f; }
+
+.growth .section-title {
+    color:var(--cream);
+    max-width:750px;
+    margin:auto;
+}
+
+.growth-description {
+    max-width:600px;
+    margin:25px auto 0;
+    color:#d0d7cc;
+    font-size:14px;
+    line-height:2;
+}
+
+.growth-cards {
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+    margin-top:60px;
+    text-align:left;
+}
+
+.growth-card {
+    border:1px solid rgba(255,255,255,.2);
+    padding:30px;
+    min-height:180px;
+}
+
+.growth-card span {
+    color:#e5a27f;
+    font-size:12px;
+    font-weight:800;
+}
+
+.growth-card h3 {
+    color:white;
+    font-family:'Playfair Display',serif;
+    font-size:25px;
+    margin:18px 0 10px;
+}
+
+.growth-card p {
+    color:#cbd4ca;
+    font-size:12px;
+    line-height:1.8;
+}
+
+/* FOOTER */
+
+footer {
+    background:var(--paper);
+    padding:75px 0 30px;
+}
+
+.footer-content {
+    text-align:center;
+    padding-bottom:60px;
+}
+
+.footer-content h2 {
+    font-family:'Playfair Display',serif;
+    color:var(--green);
+    font-size:clamp(45px,7vw,80px);
+    line-height:1.1;
+}
+
+.footer-content h2 span {
+    color:var(--orange);
+    font-style:italic;
+}
+
+.footer-content p {
+    color:var(--muted);
+    font-size:13px;
+    margin-top:20px;
+}
+
+.footer-bottom {
+    border-top:1px solid var(--line);
+    padding-top:25px;
+    display:flex;
+    justify-content:space-between;
+    color:var(--muted);
+    font-size:11px;
+    letter-spacing:1px;
+}
+
+/* ANIMATION */
+
+.reveal {
+    opacity:0;
+    transform:translateY(30px);
+    transition:all .8s ease;
+}
+
+.reveal.active {
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:800px) {
+    .nav-links {
+        gap:13px;
+        font-size:9px;
+    }
+
+    .hero { padding:65px 0 80px; }
+
+    .hero-grid,
+    .about-grid,
+    .origin-grid,
+    .family-grid,
+    .dorm-grid {
+        grid-template-columns:1fr;
+        gap:45px;
+    }
+
+    .hero h1 { font-size:75px; }
+
+    .hero-image {
+        width:85%;
+        margin:10px auto;
+    }
+
+    .hero-image img { height:400px; }
+
+    .about-side { position:static; }
+
+    .about-side .big-number { font-size:100px; }
+
+    .school-header { display:block; }
+
+    .school-header .section-text { margin-top:20px; }
+
+    .growth-cards { grid-template-columns:1fr; }
+
+    .footer-bottom {
+        gap:15px;
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+@media(max-width:480px) {
+    .nav-links {
+        gap:9px;
+        font-size:8px;
+    }
+
+    .logo { font-size:20px; }
+
+    .hero h1 { font-size:65px; }
+
+    .hero-image img { height:330px; }
+
+    section { padding:75px 0; }
+
+    .family-main,
+    .family-detail,
+    .origin-card {
+        padding:30px;
+    }
+
+    .family-main h3 { font-size:36px; }
+
+    .image-note { left:-15px; }
+
+    .dorm-art { min-height:340px; }
+
+    .mountain {
+        border-left-width:130px;
+        border-right-width:130px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="container nav-inner">
+        <a href="#" class="logo">UME<span>.</span></a>
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#journey">Journey</a>
+            <a href="#dorm">Dorm Life</a>
+            <a href="#growth">Growth</a>
+        </div>
+    </div>
+</nav>
+
+<header class="hero">
+    <div class="container hero-grid">
+        <div class="hero-text reveal">
+            <div class="eyebrow">A little story about me · 2026</div>
+            <h1>MAGAL<br><span>UME.</span></h1>
+
+            <p class="hero-description">
+                Hello! My name is Magal Umeneme, but you can call me Ume.
+                This is a little space where I share my story, my background,
+                and the journey that has shaped who I am today.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="#about" class="primary-btn">DISCOVER MY STORY</a>
+                <a href="#journey" class="text-btn">My Journey ↓</a>
+            </div>
+        </div>
+
+        <div class="hero-image reveal">
+            <img src="profile.jpg" alt="Ume Profile Photo">
+            <div class="image-note">Nice to meet you!</div>
+        </div>
+    </div>
+
+    <div class="hero-number">01</div>
+</header>
+
+<div class="marquee">
+    <div class="marquee-content">
+        MY STORY <span>✳</span> MY JOURNEY <span>✳</span>
+        MY EXPERIENCES <span>✳</span> MY STORY <span>✳</span>
+        MY JOURNEY <span>✳</span> MY EXPERIENCES <span>✳</span>
+    </div>
+</div>
+
+<section class="about" id="about">
+    <div class="container about-grid">
+        <div class="about-side reveal">
+            <div class="section-label">01 / Get to know me</div>
+            <h2 class="section-title">More than just a name.</h2>
+            <div class="big-number">U.</div>
+        </div>
+
+        <div class="about-content reveal">
+            <p class="section-text">
+                Hello, my name is Magal Umeneme, and you can call me Ume.
+                I was born on December 10, 2009, in Tembagapura.
+                I grew up in a loving family with six siblings:
+                three girls and three boys.
+            </p>
+
+            <p class="section-text">
+                My family has always supported the positive things I do.
+                Their encouragement has been an important part of my life
+                and has helped me become more confident in facing new experiences.
+            </p>
+
+            <p class="section-text">
+                I believe that every experience has something to teach us.
+                The people I meet, the places I live, and the challenges
+                I face are all parts of my personal journey.
+            </p>
+
+            <div class="about-quote">
+                "Every place I've been and every person I've met
+                has become part of my story."
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="origin">
+    <div class="container origin-grid">
+        <div class="reveal">
+            <div class="section-label">02 / Where it started</div>
+            <h2 class="section-title">A childhood in Tembagapura.</h2>
+            <p class="section-text">
+                I spent my childhood in Tembagapura, a small town in
+                Central Papua. It is where I began my education,
+                made friendships, and collected many memories.
+                Growing up there became an important chapter in my life.
+            </p>
+        </div>
+
+        <div class="origin-card reveal">
+            <div class="location">My hometown</div>
+            <h3>Tembagapura,<br>Central Papua.</h3>
+            <p>
+                The place where my story began, where I grew up,
+                learned new things, and built friendships that
+                became meaningful to me.
+            </p>
+            <div class="origin-line"></div>
+        </div>
+    </div>
+</section>
+
+<section class="family">
+    <div class="container">
+        <div class="family-heading reveal">
+            <div class="section-label">03 / My family</div>
+            <h2 class="section-title">A home full of love and support.</h2>
+        </div>
+
+        <div class="family-grid">
+            <div class="family-main reveal">
+                <div class="family-number">06</div>
+                <h3>Six siblings.<br>One family.</h3>
+                <p>
+                    I grew up with three sisters and three brothers
+                    in a family that always encourages me to do
+                    positive things.
+                </p>
+            </div>
+
+            <div class="family-detail reveal">
+                <h3>My biggest support system.</h3>
+                <p>
+                    My family has always been there to support me.
+                    Their love and encouragement remind me that
+                    I am never alone as I continue learning,
+                    growing, and discovering new things in life.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="school" id="journey">
+    <div class="container">
+        <div class="school-header reveal">
+            <div>
+                <div class="section-label">04 / My education</div>
+                <h2 class="section-title">Growing through<br>every chapter.</h2>
+            </div>
+
+            <p class="section-text">
+                Every stage of education has given me
+                new lessons, friendships, and experiences.
+            </p>
+        </div>
+
+        <div class="timeline">
+            <div class="timeline-item reveal">
+                <div class="timeline-date">Chapter 01</div>
+                <h3>Elementary School</h3>
+                <p>
+                    My educational journey began in Tembagapura.
+                    It was where I started learning, making friends,
+                    and building memories from my childhood.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-date">Chapter 02</div>
+                <h3>Middle School</h3>
+                <p>
+                    I continued my education in the same town.
+                    During these years, I grew up with friends
+                    I had known since elementary school.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-date">Chapter 03</div>
+                <h3>Manado Independent School</h3>
+                <p>
+                    When I entered MIS, I faced a new environment
+                    and a different learning experience.
+                    At first, I felt nervous because I was worried
+                    about adjusting to the school's learning system,
+                    especially because my English skills were still developing.
+                </p>
+            </div>
+
+            <div class="timeline-item reveal">
+                <div class="timeline-date">Chapter 04</div>
+                <h3>Grade 11</h3>
+                <p>
+                    With guidance and support from my teachers,
+                    I gradually improved my English skills.
+                    Now, I am in Grade 11 and continue learning
+                    and growing through every experience.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="dorm" id="dorm">
+    <div class="container dorm-grid">
+
+        <!-- CSS ILLUSTRATION: NO EXTRA IMAGE FILE -->
+        <div class="dorm-art reveal">
+            <div class="sun"></div>
+            <div class="mountain one"></div>
+            <div class="mountain two"></div>
+
+            <div class="house">
+                <div class="house-roof"></div>
+                <div class="house-window left"></div>
+                <div class="house-window right"></div>
+                <div class="house-door"></div>
+            </div>
+
+            <div class="dorm-caption">A PLACE TO CALL HOME</div>
+        </div>
+
+        <div class="dorm-content reveal">
+            <div class="section-label">05 / Life in the dormitory</div>
+            <h2 class="section-title">Friends who became family.</h2>
+
+            <p class="section-text">
+                During my education in Tembagapura, I lived in a dormitory
+                and grew up together with my friends. We shared many
+                experiences, and over time, I began to consider them
+                as my own siblings.
+            </p>
+
+            <p class="section-text">
+                Because of those experiences, moving into the MIS
+                dormitory was not completely unfamiliar to me.
+                I now live with friends from different regions,
+                giving me the opportunity to meet new people
+                and experience different backgrounds.
+            </p>
+
+            <div class="dorm-note">
+                "Sometimes, family is also made through the
+                friendships we build along the way."
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="growth" id="growth">
+    <div class="container">
+        <div class="section-label reveal">06 / Personal growth</div>
+
+        <h2 class="section-title reveal">
+            New environment.<br>
+            New experiences.<br>
+            A growing version of me.
+        </h2>
+
+        <p class="growth-description reveal">
+            Moving to a new school was not always easy.
+            I had to adjust to a different learning environment
+            and improve my English. With time, patience,
+            and the help of my teachers, I became more comfortable
+            with the experience.
+        </p>
+
+        <div class="growth-cards">
+            <div class="growth-card reveal">
+                <span>01 / ADAPT</span>
+                <h3>Adjusting</h3>
+                <p>
+                    Learning to feel comfortable in a new school
+                    and living environment.
+                </p>
+            </div>
+
+            <div class="growth-card reveal">
+                <span>02 / LEARN</span>
+                <h3>Improving</h3>
+                <p>
+                    Developing my English skills with guidance
+                    and support from my teachers.
+                </p>
+            </div>
+
+            <div class="growth-card reveal">
+                <span>03 / GROW</span>
+                <h3>Growing</h3>
+                <p>
+                    Becoming more confident through new people,
+                    challenges, and experiences.
+                </p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <div class="container">
+        <div class="footer-content reveal">
+            <div class="section-label">Thank you for visiting</div>
+            <h2>This is my story.<br>
+                <span>And it continues.</span>
+            </h2>
+            <p>Magal Umeneme · Ume · Grade 11</p>
+        </div>
+
+        <div class="footer-bottom">
+            <span>© 2026 UME PORTFOLIO</span>
+            <span>MADE WITH PERSONALITY & PURPOSE</span>
+            <span>TEMBAGAPURA — MANADO</span>
+        </div>
+    </div>
+</footer>
+
+<script>
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+        }
+    });
+}, {
+    threshold:0.12
+});
+
+document.querySelectorAll('.reveal').forEach(element => {
+    observer.observe(element);
+});
+</script>
+
+</body>
+</html>
